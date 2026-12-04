@@ -16,7 +16,7 @@ while n!=0:
 
 n=temp
 if n==ans:
-    print("The number is a Armstrong Number")
+    print("The number is a strong Number")
 else:
-    print("Not a Armstrong Number")    
+    print("Not a strong Number")    
     
